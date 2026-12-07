@@ -176,6 +176,17 @@ The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
 Tokyo sakura timing: Tokyo is usually in full bloom around the end of March. Our Tokyo days are 25 Mar (likely opening) and 3–4 Apr (late peak, petals falling).
 
+### Food budget — Dec 2026 (per person)
+Meals outside Club Med: 25 Mar (3), 26 Mar (breakfast + lunch on the way), 30 Mar (dinner), 31 Mar – 3 Apr (12), 4 Apr (3) ≈ **20–22 meals**. Club Med covers 26–30 Mar, drinks included.
+
+| Item | ¥ |
+|---|---|
+| 21 meals × ~¥2,000 average (breakfast ¥700, lunch ¥1,500, dinner ¥3,500) | 42,000 |
+| Snacks, cafés, matcha, desserts, drinks: ~¥800/day × 8 days | 6,400 |
+| **Total** | **~48,000 ≈ RM 1,250 (RM 2,500 for two)** |
+
+For comparison, the 2024 Kansai trip ran ~¥1,200 per meal, but prices have risen since and Tokyo/Fuji cost more than Kyoto.
+
 ### Shape of the trip
 - **24–26 Mar · Tokyo, 2 nights, 1 full day (Thu 25).** Stay near Haneda
   (Hamamatsucho or Shinagawa) for the 09:30 flight on the 26th. The 25th is a good
