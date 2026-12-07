@@ -128,6 +128,41 @@ Club Med is ~45% of the trip. The non-Club Med part (~7k) is in line with past t
 Savings levers: cheaper Tokyo stay near Haneda (Kamata/Keikyu line), basing in the
 Kofu basin instead of Kawaguchiko, a temple stay (shukubo) instead of a hotel night.
 
+### Transport budget — Dec 2026 (follows the "Japan 2027" tab in the sheet)
+Rate used: ¥38.5 = RM 1 (the sheet's rate). All fares are estimates; check them again closer to the trip.
+
+**Trains and buses (per person)**
+| Date | Leg | ¥ |
+|---|---|---|
+| 24 Mar | Haneda → hotel (Keikyu or monorail) | 500 |
+| 25 Mar | Kamakura day trip: JR Tokyo ⇄ Kamakura (~¥950 each way), Enoden 1-day pass ¥800, local buses | 3,100 |
+| 26 Mar | Hotel → Haneda T2 | 500 |
+| 26 Mar | New Chitose → Otaru (JR, ~¥2,000) + Otaru → Kiroro bus (¥2,000 in the 2025-26 season) | 4,000 |
+| 26–30 Mar | Inside Club Med: lifts and resort included | 0 |
+| 30 Mar | Kiroro → Otaru → New Chitose | 4,000 |
+| 30 Mar | Haneda → hotel near the airport | 300 |
+| 2 Apr | Car return → Tokyo hotel | 500 |
+| 3 Apr | Tokyo day, about 5 rides | 1,000 |
+| 4 Apr | Tokyo day + to Haneda with luggage | 1,600 |
+| | **Subtotal** | **15,500 ≈ RM 400** |
+
+⚠️ The Otaru ⇄ Kiroro bus "top season" ran 13 Dec – 22 Mar in 2025-26. Our dates (26 and 30 Mar) may fall after it, with fewer or no buses.
+Check the 2026-27 timetable (Hokkaido Access Network / Kiroro) when it's published. Fallbacks: the Club Med transfer, the Sapporo ⇄ Kiroro shuttle, or a taxi from Otaru (~¥7,000–12,000 per car).
+
+**Car, 31 Mar – 2 Apr, picked up at Haneda (per car, split by 2)**
+| Item | ¥ |
+|---|---|
+| Compact car, 3 rental days (~¥10–12k/day) | 33,000 |
+| Full insurance (CDW + NOC cover, ~¥2,200/day) + ETC card | 7,000 |
+| Expressway tolls: Haneda → Kawaguchiko (~¥5,000) + Gotemba → Tokyo (~¥4,000) + extras | 10,000 |
+| Petrol, ~350 km | 5,000 |
+| Parking (lakes, viewpoints, hotel) | 3,000 |
+| **Per car** | **58,000 ≈ RM 1,500** |
+| **Per person** | **29,000 ≈ RM 750** |
+
+**Transport total: ~RM 1,150 per person, ~RM 1,250 with a 10% buffer → RM 2,500 for two.**
+The sheet currently has RM 840 for two (Suica RM 300 + car RM 540), about RM 1,650 short.
+
 ### Shape of the trip
 - **24–26 Mar · Tokyo, 2 nights, 1 full day (Thu 25).** Stay near Haneda
   (Hamamatsucho or Shinagawa) for the 09:30 flight on the 26th. The 25th is a good
