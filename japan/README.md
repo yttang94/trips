@@ -165,6 +165,17 @@ No snow tyres (spring). If it does snow around the lakes, avoid the passes and t
 **Transport total for two: trains ~RM 790 + car ~RM 1,120 ≈ RM 1,910; with a 10% buffer ≈ RM 2,100 (RM 1,050 each).**
 The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
+### Attractions budget — Dec 2026 (per person)
+| Item | ¥ | Notes |
+|---|---|---|
+| teamLab Borderless (Azabudai Hills) *or* Planets (Toyosu) | ~4,500 | Dynamic pricing from ¥3,600 (Borderless also listed at ¥3,800); spring-break dates cost more; +¥200 if bought on site. Book online. |
+| Tokyo sakura | ~1,000 | Most spots are free: Chidorigafuchi walk, Meguro River, Ueno Park, Sumida Park, Yanaka. Paid: Shinjuku Gyoen ¥500 (advance booking in peak week), Rikugien ¥300. Chidorigafuchi rowing boat ~¥800 / 30 min per boat (sources vary). |
+| Kamakura temples | ~1,500 | Great Buddha, Hase-dera, Hokoku-ji bamboo garden (+ matcha) |
+| Fuji area | ~1,000 | Chureito Pagoda and Oishi Park free; ropeway or a museum if wanted |
+| **Total** | **~8,000 ≈ RM 210** | RM 420 for two |
+
+Tokyo sakura timing: Tokyo is usually in full bloom around the end of March. Our Tokyo days are 25 Mar (likely opening) and 3–4 Apr (late peak, petals falling).
+
 ### Shape of the trip
 - **24–26 Mar · Tokyo, 2 nights, 1 full day (Thu 25).** Stay near Haneda
   (Hamamatsucho or Shinagawa) for the 09:30 flight on the 26th. The 25th is a good
