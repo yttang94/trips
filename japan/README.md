@@ -149,19 +149,20 @@ Rate used: ¥38.5 = RM 1 (the sheet's rate). All fares are estimates; check them
 ⚠️ The Otaru ⇄ Kiroro bus "top season" ran 13 Dec – 22 Mar in 2025-26. Our dates (26 and 30 Mar) may fall after it, with fewer or no buses.
 Check the 2026-27 timetable (Hokkaido Access Network / Kiroro) when it's published. Fallbacks: the Club Med transfer, the Sapporo ⇄ Kiroro shuttle, or a taxi from Otaru (~¥7,000–12,000 per car).
 
-**Car, 31 Mar – 2 Apr, picked up at Haneda (per car, split by 2)**
-| Item | ¥ |
+**Car, 31 Mar – 2 Apr, picked up at Haneda: 1 car shared by the two of us**
+| Item | RM (whole car) |
 |---|---|
-| Compact car, 3 rental days (~¥10–12k/day) | 33,000 |
-| Full insurance (CDW + NOC cover, ~¥2,200/day) + ETC card | 7,000 |
-| Expressway tolls: Haneda → Kawaguchiko (~¥5,000) + Gotemba → Tokyo (~¥4,000) + extras | 10,000 |
-| Petrol, ~350 km | 5,000 |
-| Parking (lakes, viewpoints, hotel) | 3,000 |
-| **Per car** | **58,000 ≈ RM 1,500** |
-| **Per person** | **29,000 ≈ RM 750** |
+| Rental with snow tyres + petrol: YT's estimate, RM 220/day × 3 | 660 |
+| Expressway tolls: Haneda → Kawaguchiko (~¥5,000) + Gotemba → Tokyo (~¥4,000) + extras, ~¥10,000 | 260 |
+| Full insurance (CDW + NOC cover) + ETC card, if not already in the RM 220/day, ~¥7,000 | 180 |
+| Parking (lakes, viewpoints, hotel), ~¥3,000 | 80 |
+| **Car total** | **~1,180 (RM 590 each)** |
 
-**Transport total: ~RM 1,150 per person, ~RM 1,250 with a 10% buffer → RM 2,500 for two.**
-The sheet currently has RM 840 for two (Suica RM 300 + car RM 540), about RM 1,650 short.
+My earlier estimate (Dec 2026) was ~RM 1,500 for the car. RM 220/day (~¥8,500) is doable for a compact booked early on Klook/ToCoo.
+Snow tyres and 4WD are worth keeping: the Fuji Five Lakes (~850 m) can still get snow in late March and early April.
+
+**Transport total for two: trains ~RM 800 + car ~RM 1,180 ≈ RM 1,980; with a 10% buffer ≈ RM 2,200 (RM 1,100 each).**
+The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
 ### Shape of the trip
 - **24–26 Mar · Tokyo, 2 nights, 1 full day (Thu 25).** Stay near Haneda
