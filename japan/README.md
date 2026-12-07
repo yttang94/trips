@@ -134,16 +134,16 @@ Rate used: ¥38.5 = RM 1 (the sheet's rate). All fares are estimates; check them
 **Trains and buses (per person)**
 | Date | Leg | ¥ |
 |---|---|---|
-| 24 Mar | Haneda → hotel (Keikyu or monorail) | 500 |
-| 25 Mar | Kamakura day trip: JR Tokyo ⇄ Kamakura (~¥950 each way), Enoden 1-day pass ¥800, local buses | 3,100 |
-| 26 Mar | Hotel → Haneda T2 | 500 |
+| 24 Mar | Haneda → Yokohama Station (Keikyu, ~25 min) | 450 |
+| 25 Mar | Kamakura day trip: JR Yokohama ⇄ Kamakura (Yokosuka Line, ~25 min, ~¥370 each way), Enoden 1-day pass ¥800, local buses | 2,300 |
+| 26 Mar | Yokohama → Haneda T2 (Keikyu) | 450 |
 | 26 Mar | New Chitose → Otaru (JR, ~¥2,000) + Otaru → Kiroro bus (¥2,000 in the 2025-26 season) | 4,000 |
 | 26–30 Mar | Inside Club Med: lifts and resort included | 0 |
 | 30 Mar | Kiroro → Otaru → New Chitose | 4,000 |
 | 2 Apr | Car return → Tokyo hotel | 500 |
 | 3 Apr | Tokyo day, about 5 rides | 1,000 |
 | 4 Apr | Tokyo day + to Haneda with luggage | 1,600 |
-| | **Subtotal** | **15,200 ≈ RM 395** |
+| | **Subtotal** | **14,300 ≈ RM 370** |
 
 ⚠️ The Otaru ⇄ Kiroro bus "top season" ran 13 Dec – 22 Mar in 2025-26. Our dates (26 and 30 Mar) may fall after it, with fewer or no buses.
 Check the 2026-27 timetable (Hokkaido Access Network / Kiroro) when it's published. Fallbacks: the Club Med transfer, the Sapporo ⇄ Kiroro shuttle, or a taxi from Otaru (~¥7,000–12,000 per car).
@@ -162,7 +162,7 @@ Check the Haneda counter's closing time for the 30 Mar pickup (most close around
 
 No snow tyres (spring). If it does snow around the lakes, avoid the passes and the Subaru Line that day.
 
-**Transport total for two: trains ~RM 790 + car ~RM 1,120 ≈ RM 1,910; with a 10% buffer ≈ RM 2,100 (RM 1,050 each).**
+**Transport total for two: trains ~RM 740 + car ~RM 1,120 ≈ RM 1,860; with a 10% buffer ≈ RM 2,050 (RM 1,025 each).**
 The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
 ### Attractions budget — Dec 2026 (per person)
@@ -181,17 +181,22 @@ Meals outside Club Med: 25 Mar (3), 26 Mar (breakfast + lunch on the way), 30 Ma
 
 | Item | ¥ |
 |---|---|
-| 21 meals × ~¥2,000 average (breakfast ¥700, lunch ¥1,500, dinner ¥3,500) | 42,000 |
+| 21 meals × ¥1,800 average (YT's figure: cheap breakfasts, pricier dinners, a splurge every few days) | 37,800 |
 | Snacks, cafés, matcha, desserts, drinks: ~¥800/day × 8 days | 6,400 |
-| **Total** | **~48,000 ≈ RM 1,250 (RM 2,500 for two)** |
+| **Total** | **~44,200 ≈ RM 1,150 (RM 2,300 for two)** |
+
+Meals only (the sheet's food line): 21 × ¥1,800 × 2 = ¥75,600 ≈ RM 1,965 for two.
 
 For comparison, the 2024 Kansai trip ran ~¥1,200 per meal, but prices have risen since and Tokyo/Fuji cost more than Kyoto.
 
 ### Shape of the trip
-- **24–26 Mar · Tokyo, 2 nights, 1 full day (Thu 25).** Stay near Haneda
-  (Hamamatsucho or Shinagawa) for the 09:30 flight on the 26th. The 25th is a good
-  day for shopping (Uniqlo/GU/Onitsuka) plus Kappabashi, plus a slow, local-feeling
-  area (Yanaka). Sakura in Tokyo usually *starts* around now.
+- **24–26 Mar · Yokohama, 2 nights, 1 full day (Thu 25) → Kamakura.** Stay near
+  **Yokohama Station**: Keikyu runs straight to Haneda (~25 min) and the JR Yokosuka
+  Line straight to Kamakura (~25 min). Land 22:15 → out by ~23:00 → Keikyu to
+  Yokohama, arriving ~23:45. The last trains run until about midnight (check keikyu.co.jp).
+  Backups: the late-night Keikyu bus to YCAT/Sakuragicho, or a taxi (~¥10–13k).
+  26 Mar: leave the hotel ~07:45 for the 09:30 flight from Haneda T2 (rush hour, bags).
+  Sakura usually *starts* around now.
 - **26–30 Mar · Kiroro.** Late-March spring skiing; Kiroro keeps deep snow into April.
 - **30 Mar – 4 Apr · just the two of us, 4 full days + flight day, self-drive.**
   Plan: land at Haneda 19:05, pick up the car right away and drive to a hotel with parking.
