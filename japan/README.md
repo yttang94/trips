@@ -140,28 +140,29 @@ Rate used: ¥38.5 = RM 1 (the sheet's rate). All fares are estimates; check them
 | 26 Mar | New Chitose → Otaru (JR, ~¥2,000) + Otaru → Kiroro bus (¥2,000 in the 2025-26 season) | 4,000 |
 | 26–30 Mar | Inside Club Med: lifts and resort included | 0 |
 | 30 Mar | Kiroro → Otaru → New Chitose | 4,000 |
-| 30 Mar | Haneda → hotel near the airport | 300 |
 | 2 Apr | Car return → Tokyo hotel | 500 |
 | 3 Apr | Tokyo day, about 5 rides | 1,000 |
 | 4 Apr | Tokyo day + to Haneda with luggage | 1,600 |
-| | **Subtotal** | **15,500 ≈ RM 400** |
+| | **Subtotal** | **15,200 ≈ RM 395** |
 
 ⚠️ The Otaru ⇄ Kiroro bus "top season" ran 13 Dec – 22 Mar in 2025-26. Our dates (26 and 30 Mar) may fall after it, with fewer or no buses.
 Check the 2026-27 timetable (Hokkaido Access Network / Kiroro) when it's published. Fallbacks: the Club Med transfer, the Sapporo ⇄ Kiroro shuttle, or a taxi from Otaru (~¥7,000–12,000 per car).
 
-**Car, 31 Mar – 2 Apr, picked up at Haneda: 1 car shared by the two of us**
+**Car, picked up at Haneda on 30 Mar after the 19:05 landing, returned on the evening of 2 Apr: 1 car shared by the two of us**
+30 Mar ~20:00 → 2 Apr ~19:00 is about 71 hours, so it still counts as **3 rental days** if the car is back before the pickup time on 2 Apr.
+Check the Haneda counter's closing time for the 30 Mar pickup (most close around 21:00–22:00).
 | Item | RM (whole car) |
 |---|---|
 | Rental with snow tyres + petrol: YT's estimate, RM 220/day × 3 | 660 |
 | Expressway tolls: Haneda → Kawaguchiko (~¥5,000) + Gotemba → Tokyo (~¥4,000) + extras, ~¥10,000 | 260 |
 | Full insurance (CDW + NOC cover) + ETC card, if not already in the RM 220/day, ~¥7,000 | 180 |
-| Parking (lakes, viewpoints, hotel), ~¥3,000 | 80 |
-| **Car total** | **~1,180 (RM 590 each)** |
+| Parking (lakes, viewpoints, hotels incl. the 30 Mar airport hotel), ~¥4,500 | 120 |
+| **Car total** | **~1,220 (RM 610 each)** |
 
 My earlier estimate (Dec 2026) was ~RM 1,500 for the car. RM 220/day (~¥8,500) is doable for a compact booked early on Klook/ToCoo.
 Snow tyres and 4WD are worth keeping: the Fuji Five Lakes (~850 m) can still get snow in late March and early April.
 
-**Transport total for two: trains ~RM 800 + car ~RM 1,180 ≈ RM 1,980; with a 10% buffer ≈ RM 2,200 (RM 1,100 each).**
+**Transport total for two: trains ~RM 790 + car ~RM 1,220 ≈ RM 2,010; with a 10% buffer ≈ RM 2,200 (RM 1,100 each).**
 The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
 ### Shape of the trip
@@ -171,8 +172,8 @@ The sheet currently has RM 840 (Suica RM 300 + car RM 540).
   area (Yanaka). Sakura in Tokyo usually *starts* around now.
 - **26–30 Mar · Kiroro.** Late-March spring skiing; Kiroro keeps deep snow into April.
 - **30 Mar – 4 Apr · just the two of us, 4 full days + flight day, self-drive.**
-  Idea: land at Haneda 19:05 and stay nearby. Pick the car up at Haneda on the 31st,
-  then return it there before the 23:30 flight on 4 Apr. No city driving, no luggage hauling.
+  Plan: land at Haneda 19:05, pick up the car right away and drive to a hotel with parking.
+  Return the car on the evening of 2 Apr, then 2 nights in Tokyo by train.
 
 ### Sakura timing (typical years; real forecasts come out ~Jan–Feb 2027)
 | Place | Usual full bloom | Fit with our dates |
