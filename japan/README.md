@@ -151,18 +151,18 @@ Check the 2026-27 timetable (Hokkaido Access Network / Kiroro) when it's publish
 **Car, picked up at Haneda on 30 Mar after the 19:05 landing, returned on the evening of 2 Apr: 1 car shared by the two of us**
 30 Mar ~20:00 → 2 Apr ~19:00 is about 71 hours, so it still counts as **3 rental days** if the car is back before the pickup time on 2 Apr.
 Check the Haneda counter's closing time for the 30 Mar pickup (most close around 21:00–22:00).
+
 | Item | RM (whole car) |
 |---|---|
-| Rental with snow tyres + petrol: YT's estimate, RM 220/day × 3 | 660 |
-| Expressway tolls: Haneda → Kawaguchiko (~¥5,000) + Gotemba → Tokyo (~¥4,000) + extras, ~¥10,000 | 260 |
-| Full insurance (CDW + NOC cover) + ETC card, if not already in the RM 220/day, ~¥7,000 | 180 |
-| Parking (lakes, viewpoints, hotels incl. the 30 Mar airport hotel), ~¥4,500 | 120 |
-| **Car total** | **~1,220 (RM 610 each)** |
+| Rental + insurance, 3 days (YT's quote) | 640 |
+| Expressway tolls, ¥8,000 | 210 |
+| Petrol, ¥6,000 | 155 |
+| Parking (lakes, viewpoints, hotels incl. the 30 Mar airport hotel), ~¥4,500 | 115 |
+| **Car total** | **~1,120 (RM 560 each)** |
 
-My earlier estimate (Dec 2026) was ~RM 1,500 for the car. RM 220/day (~¥8,500) is doable for a compact booked early on Klook/ToCoo.
-Snow tyres and 4WD are worth keeping: the Fuji Five Lakes (~850 m) can still get snow in late March and early April.
+No snow tyres (spring). If it does snow around the lakes, avoid the passes and the Subaru Line that day.
 
-**Transport total for two: trains ~RM 790 + car ~RM 1,220 ≈ RM 2,010; with a 10% buffer ≈ RM 2,200 (RM 1,100 each).**
+**Transport total for two: trains ~RM 790 + car ~RM 1,120 ≈ RM 1,910; with a 10% buffer ≈ RM 2,100 (RM 1,050 each).**
 The sheet currently has RM 840 (Suica RM 300 + car RM 540).
 
 ### Shape of the trip
